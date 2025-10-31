@@ -1,0 +1,5 @@
+{
+  "name": "Stitch AI Notes",
+  "description": "An AI-powered note-making app that automatically optimizes, structures, and enhances any text input into a polished, well-organized note. All notes are stored locally in your browser.",
+  "requestFramePermissions": ["microphone"]
+}
