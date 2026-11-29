@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Stitch AI Notes project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Origami bird stitching text, voice, and photo notes together" width="220">
 </p>
 
 <h1 align="center">Stitch AI Notes</h1>
