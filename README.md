@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+<p align="center">
+  <img src="docs/readme/project-mark.svg" alt="Stitch AI Notes project mark" width="112">
+</p>
 
-# Run and deploy your AI Studio app
+<h1 align="center">Stitch AI Notes</h1>
 
-This contains everything you need to run your app locally.
+<p align="center"><strong>Give text, voice, and image notes a shared workspace where they can be reviewed and discussed.</strong></p>
 
-View your app in AI Studio: https://ai.studio/apps/drive/1EHMFbWpfnVZ5JBz7To5R_Sx2LsZ2jJPr
+Stitch is a mobile-first web prototype built with React and Vite. It pairs a browser-persisted note list with audio, vision, and chat panels backed by Gemini.
 
-## Run Locally
+## Try the workspace
 
-**Prerequisites:**  Node.js
+Open the [hosted web prototype](https://ai-powered-notemaking-mobile-app.vercel.app). [Audio](components/AudioPanel.tsx), [vision](components/VisionPanel.tsx), and [chat](components/ChatPanel.tsx) are separate inputs into the same notes interface. [The app shell](App.tsx) coordinates the panels and note state.
 
+## Run locally
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+With Node.js installed, run `npm install` and `npm run dev`. Set `GEMINI_API_KEY` in a local `.env.local` for the model-backed features. The Vite prototype places the configuration in the browser bundle. Use a development-only key.
+
+## Author
+
+Project by [Suraj Kumar](https://github.com/Suraj-creation).
